@@ -96,12 +96,4 @@ Through this project, I gained practical experience in:
 
 ---
 
-## 👨‍💻 Author
 
-**Narahari Lavanya**
-
-Aspiring Software Developer passionate about Java Development, Problem Solving, and Building Real-World Applications.
-
----
-
-⭐ If you found this project useful, consider giving it a star.
